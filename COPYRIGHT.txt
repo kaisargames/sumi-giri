@@ -1,0 +1,8 @@
+SUMI-GIRI
+Copyright (c) 2026 Kaisar Games. All rights reserved.
+
+No license is granted to copy, modify, redistribute, reverse-engineer,
+or re-host this game, its source code, visual assets, or audio files
+without prior written permission from Kaisar Games.
+
+Official site: https://kaisargames.github.io/sumi-giri/

@@ -1,0 +1,1160 @@
+{
+  "version": "2.1.0",
+  "format": "mp3",
+  "sampleRate": 48000,
+  "basePath": "assets/audio/",
+  "events": {
+    "aim_start": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.24,
+      "priority": 2,
+      "cooldownMs": 180,
+      "loop": false,
+      "variants": [
+        "aim_start_01.mp3",
+        "aim_start_02.mp3",
+        "aim_start_03.mp3"
+      ],
+      "source": "foley-v3-aim_start",
+      "durationSec": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "peakDbfs": [
+        0,
+        0,
+        0
+      ]
+    },
+    "target_lock": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.42,
+      "priority": 1,
+      "cooldownMs": 45,
+      "loop": false,
+      "variants": [
+        "target_lock_01.mp3",
+        "target_lock_02.mp3",
+        "target_lock_03.mp3"
+      ],
+      "source": "aaa-lacquer-wood-tick",
+      "durationSec": [
+        0.145,
+        0.145,
+        0.145
+      ],
+      "peakDbfs": [
+        -4.94,
+        -5.79,
+        -4.67
+      ]
+    },
+    "slash_short": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.4,
+      "priority": 3,
+      "cooldownMs": 70,
+      "loop": false,
+      "variants": [
+        "slash_short_01.mp3",
+        "slash_short_02.mp3",
+        "slash_short_03.mp3"
+      ],
+      "source": "foley-v3-slash_short",
+      "durationSec": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "peakDbfs": [
+        -0.1,
+        0,
+        -0.3
+      ]
+    },
+    "slash_long": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.44,
+      "priority": 3,
+      "cooldownMs": 70,
+      "loop": false,
+      "variants": [
+        "slash_long_01.mp3",
+        "slash_long_02.mp3",
+        "slash_long_03.mp3"
+      ],
+      "source": "foley-v3-slash_long",
+      "durationSec": [
+        0.58,
+        0.555,
+        0.58
+      ],
+      "peakDbfs": [
+        0,
+        0,
+        0
+      ]
+    },
+    "kill_hit": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.46,
+      "priority": 3,
+      "cooldownMs": 65,
+      "loop": false,
+      "variants": [
+        "kill_hit_01.mp3",
+        "kill_hit_02.mp3",
+        "kill_hit_03.mp3"
+      ],
+      "source": "foley-v3-kill_hit",
+      "durationSec": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "peakDbfs": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ink_reward": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.64,
+      "priority": 3,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "ink_reward_01.mp3",
+        "ink_reward_02.mp3"
+      ],
+      "source": "aaa-suzuri-ink-koto",
+      "durationSec": [
+        0.67,
+        0.67
+      ],
+      "peakDbfs": [
+        -3.27,
+        -3.27
+      ]
+    },
+    "shield_block": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.62,
+      "priority": 4,
+      "cooldownMs": 60,
+      "loop": false,
+      "variants": [
+        "shield_block_01.mp3",
+        "shield_block_02.mp3",
+        "shield_block_03.mp3"
+      ],
+      "source": "foley-v3-shield_block",
+      "durationSec": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "peakDbfs": [
+        -0.3,
+        -0.3,
+        -0.2
+      ]
+    },
+    "arrow_warn": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.54,
+      "priority": 4,
+      "cooldownMs": 140,
+      "loop": false,
+      "variants": [
+        "arrow_warn_01.mp3",
+        "arrow_warn_02.mp3"
+      ],
+      "source": "aaa-yumi-draw-tension",
+      "durationSec": [
+        0.35,
+        0.35
+      ],
+      "peakDbfs": [
+        -3.97,
+        -3.97
+      ]
+    },
+    "arrow_release": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.62,
+      "priority": 3,
+      "cooldownMs": 60,
+      "loop": false,
+      "variants": [
+        "arrow_release_01.mp3",
+        "arrow_release_02.mp3"
+      ],
+      "source": "aaa-yumi-twang-zip",
+      "durationSec": [
+        0.3,
+        0.3
+      ],
+      "peakDbfs": [
+        -2.87,
+        -2.87
+      ]
+    },
+    "arrow_deflect": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.54,
+      "priority": 3,
+      "cooldownMs": 60,
+      "loop": false,
+      "variants": [
+        "arrow_deflect_01.mp3",
+        "arrow_deflect_02.mp3"
+      ],
+      "source": "foley-v3-arrow_deflect",
+      "durationSec": [
+        0.52,
+        0.52
+      ],
+      "peakDbfs": [
+        0,
+        0
+      ]
+    },
+    "parry_catch": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.54,
+      "priority": 4,
+      "cooldownMs": 100,
+      "loop": false,
+      "variants": [
+        "parry_catch_01.mp3",
+        "parry_catch_02.mp3"
+      ],
+      "source": "foley-v3-parry_catch",
+      "durationSec": [
+        0.85,
+        0.85
+      ],
+      "peakDbfs": [
+        0,
+        0
+      ]
+    },
+    "player_hurt": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.84,
+      "priority": 4,
+      "cooldownMs": 120,
+      "loop": false,
+      "variants": [
+        "player_hurt_01.mp3",
+        "player_hurt_02.mp3"
+      ],
+      "source": "foley-v3-player_hurt",
+      "durationSec": [
+        0.52,
+        0.52
+      ],
+      "peakDbfs": [
+        -0.4,
+        -0.3
+      ]
+    },
+    "dry_brush": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.62,
+      "priority": 2,
+      "cooldownMs": 180,
+      "loop": false,
+      "variants": [
+        "dry_brush_01.mp3",
+        "dry_brush_02.mp3"
+      ],
+      "source": "aaa-dry-bristle-washi",
+      "durationSec": [
+        0.23,
+        0.23
+      ],
+      "peakDbfs": [
+        -3.67,
+        -3.67
+      ]
+    },
+    "sheath_click": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.38,
+      "priority": 1,
+      "cooldownMs": 160,
+      "loop": false,
+      "variants": [
+        "sheath_click_01.mp3",
+        "sheath_click_02.mp3"
+      ],
+      "source": "aaa-koiguchi-sheath-lock",
+      "durationSec": [
+        0.24,
+        0.24
+      ],
+      "peakDbfs": [
+        -3.87,
+        -3.87
+      ]
+    },
+    "graze_pass": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.48,
+      "priority": 1,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "graze_pass_01.mp3",
+        "graze_pass_02.mp3"
+      ],
+      "source": "aaa-mikiri-graze-glint",
+      "durationSec": [
+        0.35,
+        0.35
+      ],
+      "peakDbfs": [
+        -4.07,
+        -4.07
+      ]
+    },
+    "mirror_stone": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.62,
+      "priority": 2,
+      "cooldownMs": 80,
+      "loop": false,
+      "variants": [
+        "mirror_stone_01.mp3",
+        "mirror_stone_02.mp3"
+      ],
+      "source": "aaa-quartz-mirror-ring",
+      "durationSec": [
+        0.7,
+        0.7
+      ],
+      "peakDbfs": [
+        -3.07,
+        -3.07
+      ]
+    },
+    "lantern_burst": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.56,
+      "priority": 2,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "lantern_burst_01.mp3",
+        "lantern_burst_02.mp3"
+      ],
+      "source": "aaa-oil-lantern-boom",
+      "durationSec": [
+        0.78,
+        0.78
+      ],
+      "peakDbfs": [
+        -1.67,
+        -1.67
+      ]
+    },
+    "talisman_blast": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.56,
+      "priority": 2,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "talisman_blast_01.mp3",
+        "talisman_blast_02.mp3"
+      ],
+      "source": "aaa-ofuda-seal-burst",
+      "durationSec": [
+        0.82,
+        0.82
+      ],
+      "peakDbfs": [
+        -1.77,
+        -1.77
+      ]
+    },
+    "echo_slash": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.3,
+      "priority": 2,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "echo_slash_01.mp3",
+        "echo_slash_02.mp3"
+      ],
+      "source": "aaa-phantom-blade-echo",
+      "durationSec": [
+        0.5,
+        0.5
+      ],
+      "peakDbfs": [
+        -4.07,
+        -4.07
+      ]
+    },
+    "reinforce_drum": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.58,
+      "priority": 2,
+      "cooldownMs": 180,
+      "loop": false,
+      "variants": [
+        "reinforce_drum_01.mp3",
+        "reinforce_drum_02.mp3"
+      ],
+      "source": "aaa-taiko-reinforce",
+      "durationSec": [
+        1.1,
+        1.1
+      ],
+      "peakDbfs": [
+        -1.97,
+        -1.97
+      ]
+    },
+    "boss_warn": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.56,
+      "priority": 4,
+      "cooldownMs": 220,
+      "loop": false,
+      "variants": [
+        "boss_warn_01.mp3",
+        "boss_warn_02.mp3"
+      ],
+      "source": "foley-v3-boss_warn",
+      "durationSec": [
+        0.82,
+        0.82
+      ],
+      "peakDbfs": [
+        -0.2,
+        -0.2
+      ]
+    },
+    "boss_phase": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.62,
+      "priority": 4,
+      "cooldownMs": 350,
+      "loop": false,
+      "variants": [
+        "boss_phase_01.mp3"
+      ],
+      "source": "foley-v3-boss_phase",
+      "durationSec": 1.435,
+      "peakDbfs": 0
+    },
+    "ui_confirm": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.5,
+      "priority": 2,
+      "cooldownMs": 50,
+      "loop": false,
+      "variants": [
+        "ui_confirm_01.mp3"
+      ],
+      "source": "aaa-hyoshigi-confirm",
+      "durationSec": 0.28,
+      "peakDbfs": -4.47
+    },
+    "ui_technique": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.56,
+      "priority": 2,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "ui_technique_01.mp3"
+      ],
+      "source": "aaa-koto-fifth-pick",
+      "durationSec": 0.77,
+      "peakDbfs": -3.47
+    },
+    "ui_redraw": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.54,
+      "priority": 2,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "ui_redraw_01.mp3"
+      ],
+      "source": "aaa-washi-shuffle",
+      "durationSec": 0.34,
+      "peakDbfs": -4.27
+    },
+    "ui_brush_equip": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.54,
+      "priority": 2,
+      "cooldownMs": 70,
+      "loop": false,
+      "variants": [
+        "ui_brush_equip_01.mp3"
+      ],
+      "source": "aaa-koto-brush-equip",
+      "durationSec": 0.4,
+      "peakDbfs": -4.07
+    },
+    "ui_purchase": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.58,
+      "priority": 2,
+      "cooldownMs": 90,
+      "loop": false,
+      "variants": [
+        "ui_purchase_01.mp3"
+      ],
+      "source": "aaa-koban-gold-clink",
+      "durationSec": 0.52,
+      "peakDbfs": -3.47
+    },
+    "run_start": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.64,
+      "priority": 3,
+      "cooldownMs": 250,
+      "loop": false,
+      "variants": [
+        "run_start_01.mp3"
+      ],
+      "source": "aaa-scroll-odaiko-start",
+      "durationSec": 1.03,
+      "peakDbfs": -2.67
+    },
+    "scroll_clear": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.6,
+      "priority": 3,
+      "cooldownMs": 250,
+      "loop": false,
+      "variants": [
+        "scroll_clear_01.mp3"
+      ],
+      "source": "aaa-hanko-stamp-clear",
+      "durationSec": 0.79,
+      "peakDbfs": -2.87
+    },
+    "clean_clear": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.64,
+      "priority": 3,
+      "cooldownMs": 250,
+      "loop": false,
+      "variants": [
+        "clean_clear_01.mp3"
+      ],
+      "source": "aaa-koto-clean-clear",
+      "durationSec": 1.27,
+      "peakDbfs": -2.47
+    },
+    "boss_defeat": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.72,
+      "priority": 4,
+      "cooldownMs": 400,
+      "loop": false,
+      "variants": [
+        "boss_defeat_01.mp3"
+      ],
+      "source": "aaa-bonsho-boss-defeat",
+      "durationSec": 3.65,
+      "peakDbfs": -1.67
+    },
+    "run_victory": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.72,
+      "priority": 4,
+      "cooldownMs": 500,
+      "loop": false,
+      "variants": [
+        "run_victory_01.mp3"
+      ],
+      "source": "aaa-victory-cadence",
+      "durationSec": 4.25,
+      "peakDbfs": -1.67
+    },
+    "run_fail": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.66,
+      "priority": 4,
+      "cooldownMs": 400,
+      "loop": false,
+      "variants": [
+        "run_fail_01.mp3"
+      ],
+      "source": "aaa-somber-odaiko-fail",
+      "durationSec": 1.75,
+      "peakDbfs": -2.67
+    },
+    "amb_act1": {
+      "bus": "ambience",
+      "tier": 2,
+      "gain": 0.42,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "amb_act1_bamboo.mp3"
+      ],
+      "source": "aaa-act1-bamboo-grove",
+      "loopStart": 0,
+      "loopEnd": 17.95,
+      "durationSec": 18,
+      "peakDbfs": -6.12
+    },
+    "amb_act2": {
+      "bus": "ambience",
+      "tier": 2,
+      "gain": 0.42,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "amb_act2_rain.mp3"
+      ],
+      "source": "aaa-act2-hiroshige-rain",
+      "loopStart": 0,
+      "loopEnd": 17.95,
+      "durationSec": 18,
+      "peakDbfs": -7.57
+    },
+    "amb_act3": {
+      "bus": "ambience",
+      "tier": 2,
+      "gain": 0.42,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "amb_act3_night.mp3"
+      ],
+      "source": "aaa-act3-shrine-night",
+      "loopStart": 0,
+      "loopEnd": 17.95,
+      "durationSec": 18,
+      "peakDbfs": -5.23
+    },
+    "amb_act4": {
+      "bus": "ambience",
+      "tier": 2,
+      "gain": 0.42,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "amb_act4_snow.mp3"
+      ],
+      "source": "aaa-act4-alpine-snow",
+      "loopStart": 0,
+      "loopEnd": 17.95,
+      "durationSec": 18,
+      "peakDbfs": -6.54
+    },
+    "amb_act5": {
+      "bus": "ambience",
+      "tier": 2,
+      "gain": 0.42,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "amb_act5_eclipse.mp3"
+      ],
+      "source": "aaa-act5-eclipse-drone",
+      "loopStart": 0,
+      "loopEnd": 17.95,
+      "durationSec": 18,
+      "peakDbfs": -6.26
+    },
+    "mus_title_dojo": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.72,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "mus_title_dojo.mp3"
+      ],
+      "source": "aaa-koto-shakuhachi-dojo",
+      "loopStart": 0,
+      "loopEnd": 46.95,
+      "durationSec": 46.95,
+      "peakDbfs": -1.84
+    },
+    "mus_combat_calm": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.68,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "mus_combat_calm.mp3"
+      ],
+      "source": "aaa-stealth-combat-base",
+      "loopStart": 0,
+      "loopEnd": 41.9,
+      "durationSec": 41.9,
+      "peakDbfs": -5.86
+    },
+    "mus_combat_intense": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.74,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "mus_combat_intense.mp3"
+      ],
+      "source": "aaa-shamisen-taiko-layer",
+      "loopStart": 0,
+      "loopEnd": 41.9,
+      "durationSec": 41.9,
+      "peakDbfs": -5.89
+    },
+    "mus_boss": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.78,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "mus_boss.mp3"
+      ],
+      "source": "aaa-boss-duel-taiko-shamisen",
+      "loopStart": 0,
+      "loopEnd": 32,
+      "durationSec": 32,
+      "peakDbfs": -5.56
+    },
+    "mus_boss_phase2": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.56,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "variants": [
+        "mus_boss_phase2.mp3"
+      ],
+      "source": "aaa-boss-phase2-enrage-layer",
+      "loopStart": 0,
+      "loopEnd": 32,
+      "durationSec": 32,
+      "peakDbfs": -5.68
+    },
+    "elem_earth_slam": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.62,
+      "priority": 3,
+      "cooldownMs": 80,
+      "loop": false,
+      "variants": [
+        "elem_earth_slam.mp3"
+      ],
+      "source": "aaa-elem-earth-monolith-slam",
+      "durationSec": 0.95,
+      "peakDbfs": -4.6,
+      "rmsDbfs": -19.75
+    },
+    "elem_fire_peak": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.6,
+      "priority": 3,
+      "cooldownMs": 80,
+      "loop": false,
+      "variants": [
+        "elem_fire_peak.mp3"
+      ],
+      "source": "aaa-elem-fire-peak-eruption",
+      "durationSec": 0.88,
+      "peakDbfs": -4.7,
+      "rmsDbfs": -19.52
+    },
+    "elem_thunder_bolt": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.62,
+      "priority": 3,
+      "cooldownMs": 80,
+      "loop": false,
+      "variants": [
+        "elem_thunder_bolt.mp3"
+      ],
+      "source": "aaa-elem-thunder-raijin-arc",
+      "durationSec": 0.94,
+      "peakDbfs": -4.5,
+      "rmsDbfs": -19.95
+    },
+    "elem_water_surge": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.58,
+      "priority": 3,
+      "cooldownMs": 80,
+      "loop": false,
+      "variants": [
+        "elem_water_surge.mp3"
+      ],
+      "source": "aaa-elem-water-hokusai-crest",
+      "durationSec": 0.96,
+      "peakDbfs": -4.8,
+      "rmsDbfs": -20.37
+    },
+    "elem_wind_flick": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.56,
+      "priority": 3,
+      "cooldownMs": 70,
+      "loop": false,
+      "variants": [
+        "elem_wind_flick.mp3"
+      ],
+      "source": "aaa-elem-wind-fujin-flick",
+      "durationSec": 0.7,
+      "peakDbfs": -4.7,
+      "rmsDbfs": -21.88
+    },
+    "rx_storm_conduct": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.66,
+      "priority": 4,
+      "cooldownMs": 120,
+      "loop": false,
+      "variants": [
+        "rx_storm_conduct.mp3"
+      ],
+      "source": "aaa-rx-storm-conduct",
+      "durationSec": 1.06,
+      "peakDbfs": -1.6,
+      "rmsDbfs": -14.4
+    },
+    "rx_steam_veil": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.64,
+      "priority": 4,
+      "cooldownMs": 120,
+      "loop": false,
+      "variants": [
+        "rx_steam_veil.mp3"
+      ],
+      "source": "aaa-rx-steam-veil",
+      "durationSec": 1.18,
+      "peakDbfs": -1.8,
+      "rmsDbfs": -17.19
+    },
+    "rx_magma_seal": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.66,
+      "priority": 4,
+      "cooldownMs": 120,
+      "loop": false,
+      "variants": [
+        "rx_magma_seal.mp3"
+      ],
+      "source": "aaa-rx-magma-seal",
+      "durationSec": 1.16,
+      "peakDbfs": -1.6,
+      "rmsDbfs": -14.43
+    },
+    "rx_firestorm": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.66,
+      "priority": 4,
+      "cooldownMs": 120,
+      "loop": false,
+      "variants": [
+        "rx_firestorm.mp3"
+      ],
+      "source": "aaa-rx-firestorm",
+      "durationSec": 1.18,
+      "peakDbfs": -1.6,
+      "rmsDbfs": -16.37
+    },
+    "rx_shatter_quake": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.66,
+      "priority": 4,
+      "cooldownMs": 120,
+      "loop": false,
+      "variants": [
+        "rx_shatter_quake.mp3"
+      ],
+      "source": "aaa-rx-shatter-quake",
+      "durationSec": 1.22,
+      "peakDbfs": -1.6,
+      "rmsDbfs": -15.37
+    },
+    "rx_glacial_lock": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.64,
+      "priority": 4,
+      "cooldownMs": 120,
+      "loop": false,
+      "variants": [
+        "rx_glacial_lock.mp3"
+      ],
+      "source": "aaa-rx-glacial-lock",
+      "durationSec": 1.04,
+      "peakDbfs": -1.8,
+      "rmsDbfs": -20.81
+    },
+    "climax_grand": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.68,
+      "priority": 4,
+      "cooldownMs": 280,
+      "loop": false,
+      "variants": [
+        "climax_grand_01.mp3"
+      ],
+      "source": "synth-odaiko-bonsho-koto-climax",
+      "durationSec": 2.25,
+      "peakDbfs": -1.5,
+      "rmsDbfs": -18.98
+    },
+    "hanko_bloom_rare": {
+      "bus": "ui",
+      "tier": 2,
+      "gain": 0.6,
+      "priority": 4,
+      "cooldownMs": 320,
+      "loop": false,
+      "variants": [
+        "hanko_bloom_rare_01.mp3"
+      ],
+      "source": "synth-gold-hanko-rin-bloom",
+      "durationSec": 1.45,
+      "peakDbfs": -3.2,
+      "rmsDbfs": -17.07
+    },
+    "near_miss_ghost": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.46,
+      "priority": 2,
+      "cooldownMs": 110,
+      "loop": false,
+      "variants": [
+        "near_miss_ghost_01.mp3"
+      ],
+      "source": "synth-near-miss-silk-glint",
+      "durationSec": 0.42,
+      "peakDbfs": -4.8,
+      "rmsDbfs": -20.44
+    },
+    "chiburi_drop": {
+      "bus": "combat",
+      "tier": 1,
+      "gain": 0.5,
+      "priority": 2,
+      "cooldownMs": 200,
+      "loop": false,
+      "variants": [
+        "chiburi_drop_01.mp3"
+      ],
+      "source": "synth-chiburi-koiguchi-drop",
+      "durationSec": 0.78,
+      "peakDbfs": -3.5,
+      "rmsDbfs": -19.61
+    },
+    "mus_boss_act1": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.8,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 42.35,
+      "variants": [
+        "mus_boss_tengu.mp3"
+      ],
+      "durationSec": 42.35
+    },
+    "mus_boss_act1_p2": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.84,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 42.35,
+      "variants": [
+        "mus_boss_tengu_p2.mp3"
+      ],
+      "durationSec": 42.35
+    },
+    "mus_boss_act2": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.8,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 48.81,
+      "variants": [
+        "mus_boss_warlord.mp3"
+      ],
+      "durationSec": 48.81
+    },
+    "mus_boss_act2_p2": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.84,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 48.81,
+      "variants": [
+        "mus_boss_warlord_p2.mp3"
+      ],
+      "durationSec": 48.81
+    },
+    "mus_boss_act3": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.8,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 45,
+      "variants": [
+        "mus_boss_oni.mp3"
+      ],
+      "durationSec": 45
+    },
+    "mus_boss_act3_p2": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.84,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 45,
+      "variants": [
+        "mus_boss_oni_p2.mp3"
+      ],
+      "durationSec": 45
+    },
+    "mus_boss_act4": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.8,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 46.45,
+      "variants": [
+        "mus_boss_yuki.mp3"
+      ],
+      "durationSec": 46.45
+    },
+    "mus_boss_act4_p2": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.84,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 46.45,
+      "variants": [
+        "mus_boss_yuki_p2.mp3"
+      ],
+      "durationSec": 46.45
+    },
+    "mus_boss_act5": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.82,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 48,
+      "variants": [
+        "mus_boss_shogun.mp3"
+      ],
+      "durationSec": 48
+    },
+    "mus_boss_act5_p2": {
+      "bus": "music",
+      "tier": 2,
+      "gain": 0.86,
+      "priority": 1,
+      "cooldownMs": 0,
+      "loop": true,
+      "loopStart": 0,
+      "loopEnd": 48,
+      "variants": [
+        "mus_boss_shogun_p2.mp3"
+      ],
+      "durationSec": 48
+    }
+  }
+}
