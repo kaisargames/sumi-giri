@@ -3,7 +3,7 @@
   "short_name": "SUMI-GIRI",
   "description": "One-stroke Edo woodblock slash roguelite. Chain ink kills to refund your brush, survive the scroll gauntlet, and shatter the Tengu Master.",
   "start_url": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "orientation": "portrait",
   "background_color": "#f2ead9",
   "theme_color": "#f2ead9",
