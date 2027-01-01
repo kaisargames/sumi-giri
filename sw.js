@@ -1,5 +1,5 @@
-const BUILD = 'daa4366bd84b578b';
-const SHELL = {"index.html":"de22049b1e5d38d4","manifest.webmanifest":"cae1411b6d16e4d1","assets/ui/apple-touch-icon.png":"0ca8c573264371f5","assets/ui/icon-192.png":"22b783f7e3d2d961","assets/ui/icon-512.png":"9996d73d12df0e3a","assets/ui/sumi-brush.woff2":"6242a8c32b221de4","assets/ui/sumi-text.woff2":"73d7c481bac4ef68","assets/ui/ui_brush_cursor.png":"dac53374ee9b38e1"}; // path: hash of the file
+const BUILD = '0201b578d5776495';
+const SHELL = {"index.html":"0e4922b2eadedb0c","manifest.webmanifest":"cae1411b6d16e4d1","assets/ui/apple-touch-icon.png":"0ca8c573264371f5","assets/ui/icon-192.png":"22b783f7e3d2d961","assets/ui/icon-512.png":"9996d73d12df0e3a","assets/ui/sumi-brush.woff2":"622cd458154b6a21","assets/ui/sumi-text.woff2":"73d7c481bac4ef68","assets/ui/ui_brush_cursor.png":"dac53374ee9b38e1"}; // path: hash of the file
 const AUDIO_VERSION = '2.0.0';
 const SHELL_CACHE = `sumigiri-shell-${BUILD}`;
 const AUDIO_CACHE = 'sumigiri-audio';
